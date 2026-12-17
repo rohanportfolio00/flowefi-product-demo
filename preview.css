@@ -1,0 +1,24 @@
+/* The original offer and app appearance, without any live purchase calls. */
+.flow-preview-offers{display:grid;gap:10px;width:100%;margin:12px 0 14px;color:#181111}
+.flow-pack{background:#fff;border:2px solid #85a7ca;border-radius:8px;display:block;text-align:left;padding:0;overflow:hidden;width:100%;cursor:pointer;color:#020202;font:inherit}
+.flow-pack[aria-pressed=true]{background:#eaf2fa}
+.flow-pack-body{display:grid;grid-template-columns:50px minmax(0,1fr) auto;gap:10px;align-items:center;padding:15px}
+.flow-pack-body strong{display:block;font-size:18px;font-weight:700;line-height:1.2}
+.flow-pack em{display:block;color:#444;font-size:14px;line-height:1.3;margin-top:5px}
+.flow-pack-price{text-align:right;white-space:nowrap}
+.flow-pack-price strong{font-size:19px}.flow-pack-price del{font-size:12px;font-style:italic;color:#444}
+.flow-pack-picture{position:relative;width:50px;height:50px;display:block;border-radius:10px;background:#d3e6f3}
+.flow-pack-picture img{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.flow-pack-picture small{position:absolute;left:-5px;bottom:-3px;color:white;background:black;padding:2px 3px;border-radius:4px;font-size:12px}
+.flow-popular{display:block;text-align:center;background:#000;color:#fff;font-size:13px;font-weight:700;padding:5px}
+.flow-ship{display:table;margin-top:5px;background:#000;color:#eafdfa;border-radius:4px;padding:2px 8px;font-size:12px}
+.flow-saving{border:1px solid #469873;background:#e8f5ee;color:#1b4332;padding:11px 13px;display:flex;align-items:center;gap:8px;border-radius:8px;font-size:14px}
+.flow-buy{display:flex;align-items:center;justify-content:center;gap:14px;position:relative;background:#000;color:#fff;width:100%;height:44px;border:0;border-radius:5px;cursor:pointer;font:inherit}
+.flow-buy img{width:54px;height:auto}.flow-buy .flow-powered{position:absolute;bottom:2px;right:10px;width:80px}
+.flow-review{max-width:1200px;margin:auto;padding:55px max(18px,2%);min-height:231px;text-align:center}
+.flow-review h2{text-align:left;font-size:20px;font-weight:400;margin:0 0 24px}
+.flow-review p{margin:0 0 16px}
+.flow-review button{background:#7c0927;border:0;border-radius:8px;color:white;padding:8px 18px;font:inherit;cursor:pointer}
+.flow-demo-message{position:fixed;z-index:2147483000;bottom:16px;left:16px;right:16px;max-width:480px;margin:auto;padding:12px 15px;color:#fff;background:#1b344c;border-radius:7px;text-align:center}
+.m-product-media--slider .swiper-container,.m-product-media--slider .nav-swiper-container{opacity:1!important}
+@media(max-width:520px){.flow-pack-body{grid-template-columns:40px minmax(0,1fr) auto;gap:8px;padding:10px}.flow-pack-picture{width:40px;height:40px}.flow-pack-body strong{font-size:15px}.flow-pack-price strong{font-size:15px}.flow-pack em,.flow-saving{font-size:12px}.flow-buy .flow-powered{right:4px;width:52px}.flow-review{padding-block:32px;min-height:175px}}
